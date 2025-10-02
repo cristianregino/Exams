@@ -1,0 +1,71 @@
+Pregunta 1: Comprobación de conocimientos
+
+Pregunta 1: ¿Cuáles dos afirmaciones explican la arquitectura de data lakehouse y sus beneficios?
+Respuesta: La arquitectura de data lakehouse proporciona una plataforma unificada para todo tipo de datos, compatible con cargas de trabajo de inteligencia empresarial (BI) e inteligencia artificial (IA).
+Respuesta: La arquitectura de data lakehouse ofrece las ventajas de los almacenes de datos y los data lakes al construir una capa de gestión y formato de datos sobre un data lake abierto.
+
+Pregunta 2: ¿Cómo respalda Databricks la seguridad y la gobernanza de datos en diferentes plataformas en la nube?
+Respuesta: Databricks utiliza múltiples herramientas de seguridad y gobernanza de datos dentro de la plataforma para dar soporte a diversos casos de uso y equipos de datos.
+Respuesta: Databricks aprovecha Unity Catalog para proporcionar una capa de gobernanza unificada para todos los datos y activos de IA alojados en el ecosistema de datos.
+
+Pregunta 3: ¿Qué afirmación describe la función de Unity Catalog dentro de la plataforma de inteligencia de datos de Databricks?
+Respuesta: Unity Catalog proporciona una interfaz única para gestionar los permisos, las auditorías y el uso compartido de datos en toda la plataforma para todas sus necesidades de gobernanza de datos e IA.
+
+Pregunta 4: ¿Cuáles son tres de las principales características y beneficios que la tecnología DLT ofrece a la ingeniería de datos en Databricks?
+Respuesta: Compatibilidad unificada con lotes y streaming.
+Respuesta: Gestión automática de la infraestructura.
+Respuesta: Un marco ETL declarativo.
+
+Pregunta 5: ¿Cuál es la misión de Databricks?
+Respuesta: Democratizar los datos y la IA.
+
+Pregunta 6: ¿Cuál es la importancia de la adquisición de MosaicML por parte de Databricks?
+Respuesta: Respaldó la necesidad de potentes modelos y herramientas de IA generativa en Databricks.
+
+Pregunta 7: ¿Cuáles son tres beneficios de la computación sin servidor en Databricks?
+Respuesta: Mayor fiabilidad.
+Respuesta: Experiencia de usuario simplificada.
+Respuesta: Escalado más rápido.
+
+Pregunta 8: ¿Qué es Delta Sharing y cuál es su principal beneficio?
+Respuesta: Delta Sharing es una herramienta de intercambio abierta y multiplataforma que permite compartir datos sin duplicación.
+
+Pregunta 9: ¿Cuáles dos opciones describen los beneficios de integrar IA en el núcleo de la Plataforma Databricks?
+Respuesta: El uso de IA mejora la experiencia del usuario con un asistente de IA siempre disponible para facilitar la depuración y la mejora del código.
+Respuesta: La aplicación de IA ayuda a la plataforma a comprender la estructura, el uso y el significado de los datos, lo que ayuda a los usuarios a aumentar la productividad y optimizar las cargas de trabajo.
+
+Pregunta 10: ¿Cuál es el propósito del Asistente de Databricks?
+Respuesta: Servir de complemento para la codificación y las necesidades de la plataforma en toda la interfaz de usuario.
+
+Pregunta 11: ¿Cuál es la función de los comentarios generados por IA en Databricks?
+Respuesta: Generar automáticamente comentarios informativos de tablas y columnas, mejorando la búsqueda y las interfaces de lenguaje natural.
+
+Pregunta 12: ¿Cuál es la función principal de los Cuadernos de Databricks?
+Respuesta: Los Cuadernos de Databricks proporcionan un entorno colaborativo y reproducible para los profesionales de datos, compatible con varios idiomas.
+
+Pregunta 13: ¿Cuál es la importancia del marco Well-Architected Lakehouse? Respuesta: Extiende los marcos de trabajo bien diseñados en la nube al centro de datos, garantizando la excelencia operativa, la seguridad, la fiabilidad, la eficiencia del rendimiento y la optimización de costes.
+
+Pregunta 14: ¿Cómo ayuda Databricks a los usuarios sin conocimientos técnicos a obtener información de los datos mediante lenguaje natural?
+Respuesta: A través de AI/BI Genie Spaces y Databricks Assistant, que permiten a los usuarios interactuar con los datos mediante indicaciones en lenguaje natural.
+
+Pregunta 15: ¿Cuál es el principal beneficio de la compatibilidad de Delta Lake con las transacciones ACID?
+Respuesta: Garantiza la fiabilidad y la consistencia de los datos.
+
+Pregunta 16: ¿Cuál es el objetivo principal de Databricks Marketplace?
+Respuesta: Proporcionar un mercado abierto para datos, análisis y productos de IA, que facilite la colaboración y la monetización.
+
+Pregunta 17: ¿Cuál es la función de Databricks Lakeflow Jobs?
+Respuesta: Orquestar todo tipo de trabajos dentro de la plataforma, proporcionando flujos de control, activadores y monitorización.
+
+Pregunta 18: ¿Cuáles tres de los siguientes beneficios proporciona directamente Databricks?
+Respuesta: Proporciona un enfoque unificado de seguridad y gobernanza para todos los activos de datos.
+Respuesta: Se basa en código abierto y estándares abiertos.
+Respuesta: Está disponible en múltiples plataformas en la nube.
+
+Pregunta 19: ¿Cuáles tres de las siguientes funciones están disponibles en el espacio de trabajo de Databricks?
+Respuesta: Trabajos de Lakeflow.
+Respuesta: Gestión de Metastore.
+Respuesta: Notebooks.
+
+Pregunta 20: ¿Cuáles de los siguientes servicios o capacidades son compatibles con las funciones de almacenamiento de datos en Databricks?
+Respuesta: Databricks SQL.

@@ -1,0 +1,72 @@
+Question None: Knowledge Check
+
+Question 1: Which two statements provide an explanation of data lakehouse architecture and its benefits?
+Answer: The data lakehouse architecture provides a unified platform for all data types with support for both BI and AI workloads.
+Answer: Data lakehouse architecture offers the benefits of both data warehouses and data lakes by building a data management and formatting layer on top of an open data lake.
+
+Question 2: How does Databricks support data security and governance across different cloud platforms?
+Answer: Databricks uses multiple data security and governance tools within the platform to support various use cases and data teams in the platform.
+Answer: Databricks leverages Unity Catalog to provide a unified governance layer for all data and AI assets housed within the data ecosystem.
+
+Question 3: Which statement describes the role of Unity Catalog within the Databricks Data Intelligence Platform?
+Answer: Unity Catalog provides a single interface to manage platform-wide permissions, audits, and data sharing for all your data and AI governance needs.
+
+Question 4: What are three of the main features and benefits DLT provides to data engineering on Databricks?
+Answer: Unified batch and streaming support
+Answer: Automatic infrastructure management
+Answer: A declarative ETL framework
+
+Question 5: What is the mission of Databricks?
+Answer: To democratize data and AI.
+
+Question 6: What is the significance of the MosaicML acquisition by Databricks?
+Answer: It supported the need for powerful Generative AI models and tools within Databricks.
+
+Question 7: Which three options are benefits of serverless compute in Databricks?
+Answer: Improved reliability
+Answer: Simplified user experience
+Answer: Faster scaling
+
+Question 8: What is Delta Sharing, and its primary benefit?
+Answer: Delta Sharing is an open, cross-platform sharing tool that allows for the sharing of data without duplication.
+
+Question 9: What two options describe benefits of integrating AI into the core of the Databricks Platform?
+Answer: Using AI enhances the user experience with an always-ready AI assistant to support debugging and code enhancement.
+Answer: Applying AI helps the platform to understand data structure, usage, and meaning, it helps users boost productivity and optimize workloads.
+
+Question 10: What is the purpose of Databricks Assistant?
+Answer: To act as a companion for coding and platform needs throughout the platform UI.
+
+Question 11: What is the role of AI-generated comments in Databricks?
+Answer: To automatically generate informative table and column comments, improving search and natural language interfaces.
+
+Question 12: What is the primary function of Databricks Notebooks?
+Answer: Databricks Notebooks provide a collaborative, reproducible environment for data practitioners with support for multiple languages.
+
+Question 13: What is the significance of the Well-Architected Lakehouse framework?
+Answer: It extends the cloud well-architected frameworks to the lakehouse, ensuring operational excellence, security, reliability, performance efficiency, and cost optimization.
+
+Question 14: How does Databricks support non-technical users in gaining insights from data using natural language?
+Answer: Through AI/BI Genie Spaces and Databricks Assistant, which allow users to interact with data using natural language prompts.
+
+Question 15: What is the primary benefit of Delta Lake's support for ACID transactions?
+Answer: It ensures data reliability and consistency
+
+Question 16: What is the core purpose of Databricks Marketplace?
+Answer: To provide an open marketplace for data, analytics, and AI products, enabling collaboration and monetization.
+
+Question 17: What is the role of Databricks Lakeflow Jobs?
+Answer: To orchestrate all types of jobs within the platform, providing control flows, triggers, and monitoring.
+
+Question 18: Which three of the following benefits are provided directly by Databricks?
+Answer: It provides a unified security and governance approach to all data assets
+Answer: It’s built on open source and open standards
+Answer: It’s available on and across multiple cloud platforms
+
+Question 19: Which three of the following features are available within the Databricks Workspace?
+Answer: Lakeflow Jobs
+Answer: Metastore management
+Answer: Notebooks
+
+Question 20: Which of the following services or capabilities supports data warehousing capabilities on Databricks
+Answer: Databricks SQL
