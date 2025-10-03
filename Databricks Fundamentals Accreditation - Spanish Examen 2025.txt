@@ -1,0 +1,70 @@
+1. ¿Qué dos afirmaciones proporcionan una explicación de la arquitectura de data lakehouse y sus beneficios?
+- La arquitectura de data lakehouse proporciona una plataforma unificada para todos los tipos de datos con soporte para cargas de trabajo BI y IA.
+- La arquitectura de data lakehouse ofrece los beneficios de los data warehouses y los lagos de datos al crear una capa de gestión y formato de datos sobre un data lake abierto.
+
+2. ¿Cómo apoya Databricks la seguridad y la gobernanza de datos en diferentes plataformas en la nube?
+- Databricks utiliza múltiples herramientas de seguridad y gobernanza de datos dentro de la plataforma para respaldar varios casos de uso y equipos de datos en la plataforma.
+- Databricks aprovecha Unity Catalog para proporcionar una capa de gobernanza unificada para todos los datos y activos IA alojados en el ecosistema de datos.
+
+3. ¿Qué enunciado describe el papel de Unity Catalog dentro del Plataforma de Inteligencia de Datos de Databricks?
+- Unity Catalog proporciona una interfaz única para administrar los permisos, las auditorías y el intercambio de datos en toda la plataforma para todas sus necesidades de datos y gobernanza IA.
+
+4. ¿Cuáles son las tres principales características y beneficios que Lakeflow Pipelines proporciona a la ingeniería de datos en Databricks?
+- Soporte unificado de lotes (batch) y transmisión (streaming)
+- Un ETL framework declarativo
+- Gestión automática de infraestructuras
+
+5. ¿Cuál es la misión de Databricks?
+- Democratizar los datos y la IA.
+
+6. ¿Cuál es la importancia de la adquisición de MosaicML por parte de Databricks?
+- Apoyó la necesidad de modelos y herramientas Generativas IA potentes dentro de Databricks.
+
+7. ¿Cuáles son las tres opciones que son beneficios de la computación sin servidor (serverless) en Databricks?
+- Fiabilidad mejorada
+- Experiencia de usuario simplificada
+- Escalado más rápido
+
+8. ¿Qué es Delta Sharing y cuál es su principal beneficio?
+- Delta Sharing es una herramienta abierta de intercambio multiplataforma que permite compartir datos sin duplicación.
+
+9. ¿Qué dos opciones describen los beneficios de integrar la IA en el núcleo del Databricks Platform?
+- La aplicación de IA ayuda a la plataforma a comprender la estructura, el uso y el significado de los datos, IT ayuda a los usuarios a aumentar la productividad y optimizar las cargas de trabajo.
+- El uso de IA mejora la experiencia del usuario con un asistente de IA siempre listo para admitir la depuración y la mejora del código.
+
+10. ¿Cuál es el propósito de Databricks Assistant?
+- Para actuar como complemento de las necesidades de codificación y plataforma en toda la interfaz de usuario de la plataforma.
+
+11. ¿Cuál es el papel de los comentarios generados por IA en Databricks?
+- Para generar automáticamente comentarios informativos de tablas y columnas, mejorando las interfaces de búsqueda y lenguaje natural.
+
+12. ¿Cuál es la función principal de Databricks Notebooks?
+- Databricks Notebooks proporcionan un entorno colaborativo y reproducible para los profesionales de datos con soporte para múltiples idiomas.
+
+13. ¿Cuál es la importancia del Well-Architected Lakehouse Framework?
+- Se extiende los frameworks o marcos de buena arquitectura de la nube a lakehouse, lo que garantiza la excelencia operativa, la seguridad, la confiabilidad, la eficiencia del rendimiento y la optimización de costos.
+
+14. ¿Cómo ayuda Databricks a los usuarios no técnicos a obtener información de los datos utilizando el lenguaje natural?
+- A través de AI/BI Genie Spaces y Databricks Assistant, que permiten a los usuarios interactuar con los datos mediante indicaciones en lenguaje natural.
+
+15. ¿Cuál es el principal beneficio del soporte de Delta Lake para las transacciones de ACID?
+- Esto garantiza la fiabilidad y coherencia de los datos.
+
+16. ¿Cuál es el propósito principal de Databricks Marketplace?
+- Proporcionar un marketplace abierto para datos, analíticas y productos de IA,
+
+17. ¿Cuál es el papel de Databricks Lakeflow Jobs?
+- Para orquestar todo tipo de trabajos dentro de la plataforma, proporcionando flujos de control, disparadores y monitoreo.
+
+18. ¿Cuáles de los siguientes tres beneficios son proporcionados directamente por Databricks?
+- Está disponible en y a través de múltiples plataformas en la nube
+- Se basa en código abierto y estándares abiertos
+- Proporciona un enfoque unificado de seguridad y gobernanza para todos los activos de datos
+
+19. ¿Cuáles tres de las siguientes funciones están disponibles en el Databricks Workspace?
+- Explorador de catálogos
+- Notebooks
+- Lakeflow Jobs
+
+20. ¿Cuál de los siguientes servicios o capacidades admite capacidades de almacenamiento de datos en Databricks?
+- Databricks SQL
